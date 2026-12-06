@@ -26,7 +26,7 @@
 
 </div>
 
----
+<img src="assets/cyber_divider.gif" width="100%" alt="" />
 
 > [!IMPORTANT]
 > **Real-World Regulatory Impact on `25,453` Unseen Out-of-Time Inspections (`2025–2026`, `35.54%` Base Rate):**
@@ -72,11 +72,17 @@
 </tr>
 </table>
 
----
+<img src="assets/cyber_divider.gif" width="100%" alt="" />
 
 ## Dataset & 25-Feature Contract
 
 Built via [`scripts/bootstrap_model.py`](./scripts/bootstrap_model.py) using strict **out-of-time temporal partitioning** (`prior_dates < target_date`) so zero current-visit findings leak into predictions:
+
+<div align="center">
+<img src="assets/dataset_telemetry.gif" alt="Leakage-Free Temporal Splits & Top Global SHAP Predictors" width="100%" />
+</div>
+
+<br/>
 
 - **Total Snapshots:** `129,151` (`2019-04-22` to `2026-09-11`) &nbsp;|&nbsp; **Unique Facilities:** `26,304` &nbsp;|&nbsp; **Target (`target_non_compliant`):** `1` = `Fail` OR `Pass w/ Conditions`, `0` = `Pass`
 - **Temporal Splits:** Train (`<= 2023`), Validation (`2024`), Holdout Test (`>= 2025`: `25,453` inspections, `9,047` positives = `35.54%` base rate)
@@ -89,7 +95,7 @@ Built via [`scripts/bootstrap_model.py`](./scripts/bootstrap_model.py) using str
 | **Inspection Cadence &amp; Gaps** | `5` | `days_since_last_inspection`, `days_since_last_failure`, `average_inspection_gap`, `maximum_inspection_gap`, `inspection_frequency` | `days_since_last_inspection` (`0.0113`) |
 | **Establishment Metadata** | `5` | `risk_numeric`, `risk_missing`, `facility_category` (`OneHot`), `Zip` (`OneHot`), `geo_imputed` | Structural category &amp; spatial ZIP controls |
 
----
+<img src="assets/cyber_divider.gif" width="100%" alt="" />
 
 ## Live Explainability & What-If Showcase
 
@@ -99,7 +105,7 @@ Inspectors can run live analysis on any establishment (`POST /api/analyze`), rev
 <img src="assets/shap_waterfall_demo.gif" alt="Live Risk Gauge, SHAP TreeExplainer Attribution & What-If Remediation Simulation" width="100%" />
 </div>
 
----
+<img src="assets/cyber_divider.gif" width="100%" alt="" />
 
 ## End-to-End Inference Pipeline
 
@@ -107,9 +113,13 @@ Inspectors can run live analysis on any establishment (`POST /api/analyze`), rev
 <img src="assets/foodsafe_pipeline.gif" alt="FoodSafe AI 5-Stage Leakage-Free Inference Pipeline" width="100%" />
 </div>
 
----
+<img src="assets/cyber_divider.gif" width="100%" alt="" />
 
 ## Statutory FSSAI RBIS vs. FoodSafe AI
+
+<div align="center">
+<img src="assets/fssai_vs_ai_pulse.gif" alt="Animated FSSAI RBIS vs FoodSafe AI Benchmark & False Positive Reduction" width="100%" />
+</div>
 
 ### 1. Out-of-Time Evaluation Metrics (`25,453` Test Rows, `2025–2026`)
 
@@ -148,7 +158,7 @@ Inspectors can run live analysis on any establishment (`POST /api/analyze`), rev
 </table>
 </div>
 
----
+<img src="assets/cyber_divider.gif" width="100%" alt="" />
 
 ## Repository Blueprint
 
@@ -161,7 +171,7 @@ FoodSafe-AI/
 ├── 03_FSSAI_Baseline_And_Evaluation/      # FSSAI RBIS code (baseline_fssai.py), benchmarks & 4 PNG charts
 ├── 04_System_Architecture_And_Verification/# Architecture, API contract, deployment & forensic verification logs
 ├── 05_Implementation_And_Audit_Reports/   # Full technical implementation & 100-section engineering audit reports
-├── assets/                                # Animated GIF banners & live workflow showcases
+├── assets/                                # 7 custom dark-mode animated GIFs & live showcases
 ├── backend/
 │   ├── app/                               # FastAPI routes, ML, TreeSHAP, FSSAI, recommendations & SQLite3 engine
 │   ├── data/                              # Leakage-free feature store, metadata & current rankings
@@ -178,7 +188,7 @@ FoodSafe-AI/
 | **[`04_System_Architecture_And_Verification/`](./04_System_Architecture_And_Verification/ARCHITECTURE.md)** | Full 4-layer architecture notes, REST endpoint guide, deployment checklist, and forensic verification audit. |
 | **[`05_Implementation_And_Audit_Reports/`](./05_Implementation_And_Audit_Reports/README.md)** | Consolidated 100-section technical implementation logs, hardened release checklists, and completion audits. |
 
----
+<img src="assets/cyber_divider.gif" width="100%" alt="" />
 
 ## System Architecture & Workflows
 
@@ -251,9 +261,13 @@ sequenceDiagram
 
 </details>
 
----
+<img src="assets/cyber_divider.gif" width="100%" alt="" />
 
 ## Quick Start
+
+<div align="center">
+<img src="assets/terminal_quickstart.gif" alt="FoodSafe AI FastAPI Uvicorn Boot Sequence" width="100%" />
+</div>
 
 ### 1. Local Setup (Windows / Linux / macOS)
 
@@ -288,7 +302,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe scripts/bootstrap_model.py
 ```
 
----
+<img src="assets/cyber_divider.gif" width="100%" alt="" />
 
 ## Contributors
 
