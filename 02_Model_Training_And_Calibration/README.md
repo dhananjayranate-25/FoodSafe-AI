@@ -11,9 +11,9 @@
    - Generates out-of-fold raw RF probabilities via `StratifiedKFold(n_splits=3, shuffle=True, random_state=42)`.
    - Converts probabilities to clipped log-odds (`logit(p) = ln(clip(p, 1e-6, 1-1e-6) / (1 - clip(p)))`).
    - Fits a `LogisticRegression(max_iter=1000, random_state=42)` Platt calibrator so `risk_score_0_100 = calibrated_probability * 100`.
-4. **Saved Deployment Artifacts (`backend/model/`):**
-   - `final_noncompliance_model_bundle.joblib` (pipeline, calibrator, 25-feature schema, `0.49` threshold)
-   - `metrics.json`, `topk.json`, `model_manifest.json`, `shap_global_feature_importance.csv`
+4. **Saved Deployment Artifacts (`backend/model/` &amp; [`./artifacts/`](./artifacts)):**
+   - [`../backend/model/final_noncompliance_model_bundle.joblib`](../backend/model/final_noncompliance_model_bundle.joblib) (pipeline, calibrator, 25-feature schema, `0.49` threshold)
+   - [`artifacts/metrics.json`](./artifacts/metrics.json), [`artifacts/topk.json`](./artifacts/topk.json), [`artifacts/model_manifest.json`](./artifacts/model_manifest.json), [`artifacts/shap_global_feature_importance.csv`](./artifacts/shap_global_feature_importance.csv), [`artifacts/current_dashboard_summary.json`](./artifacts/current_dashboard_summary.json)
 
 ## 2. Out-of-Time Test Performance (`2025-2026`, `25,453` Inspections)
 Verified directly via `backend/app/main.py` (`evaluate_model()` & `model_manifest.json`):

@@ -1,0 +1,12 @@
+{
+  "establishments": 26304,
+  "risk_levels": {
+    "MEDIUM": 16073,
+    "LOW": 8130,
+    "HIGH": 2101
+  },
+  "threshold": 0.49,
+  "model_version": "RF-NC-v1.0",
+  "last_snapshot_date": "2026-09-11",
+  "scoring_seconds": 0.461
+}
