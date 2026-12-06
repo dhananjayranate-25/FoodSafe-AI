@@ -134,8 +134,7 @@ Baseline model of FSSAI/
 scratch/
 runtime/evidence/
 docs/
-FOODSAFE_AI_FINAL_FORENSIC_VERIFICATION_REPORT.md
-scripts/build_comprehensive_fssai_doc.py
+/FOODSAFE_AI_FINAL_FORENSIC_VERIFICATION_REPORT.md
 scripts/generate_*docx*.py
 scripts/generate_fssai_report.py
 scripts/generate_presentation_docx.py
