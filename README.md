@@ -299,14 +299,14 @@ python -m venv .venv
         <img src="https://github.com/dhananjayranate-25.png?size=80" width="80px;" alt="Dhananjay Ranate"/><br />
         <sub><b>Dhananjay Ranate</b></sub>
       </a><br />
-      <sub>ML Engineering, FastAPI &amp; Architecture</sub>
+      <sub>FSSAI Baseline, FastAPI &amp; Architecture</sub>
     </td>
     <td align="center">
       <a href="https://github.com/Sanket671">
         <img src="https://github.com/Sanket671.png?size=80" width="80px;" alt="Sanket Motewar"/><br />
         <sub><b>Sanket Motewar</b></sub>
       </a><br />
-      <sub>Dataset, Modeling &amp; FSSAI Baseline</sub>
+      <sub>Dataset, Modeling &amp; ML Engineering</sub>
     </td>
   </tr>
 </table>
