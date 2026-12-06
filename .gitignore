@@ -1,0 +1,140 @@
+.venv/
+__pycache__/
+*.pyc
+runtime/*.db
+logs/*.log
+backend/model/candidate_*.joblib
+backend/model/candidate_*.json
+
+
+# ============================================================
+# PYTHON VIRTUAL ENVIRONMENT
+# ============================================================
+
+.venv/
+venv/
+env/
+
+# Python cache / compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Testing / tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+htmlcov/
+
+
+# ============================================================
+# JUPYTER
+# ============================================================
+
+.ipynb_checkpoints/
+
+
+# ============================================================
+# NODE / FRONTEND GENERATED FILES
+# ============================================================
+
+node_modules/
+dist/
+build/
+.next/
+.vite/
+coverage/
+
+
+# ============================================================
+# LOCAL RUNTIME DATA
+# ============================================================
+
+runtime/*.db
+runtime/*.sqlite
+runtime/*.sqlite3
+
+# Logs
+logs/
+*.log
+
+
+# ============================================================
+# TEMPORARY / OS FILES
+# ============================================================
+
+.DS_Store
+Thumbs.db
+
+*.tmp
+*.temp
+*.bak
+*.old
+*~
+*.swp
+*.swo
+
+
+# ============================================================
+# ARCHIVES / LOCAL TRANSFER PACKAGES
+# ============================================================
+
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+
+# ============================================================
+# LARGE RAW / REGENERABLE DATA
+# ============================================================
+
+# Large raw prediction snapshot
+backend/data/raw_ml_prediction_snapshots.csv
+
+# Large raw/intermediate datasets if present
+backend/data/ml_prediction_snapshots.csv
+
+
+# ============================================================
+# CANDIDATE MODELS GENERATED DURING EXPERIMENTS
+# ============================================================
+
+backend/model/candidate_*.joblib
+backend/model/candidate_*.json
+
+
+# ============================================================
+# LOCAL DEVELOPMENT / IDE
+# ============================================================
+
+.vscode/*.log
+.idea/
+*.iml
+
+
+# ============================================================
+# LOCAL REPORTS, DOCX, PDF, PRESENTATIONS & WORKING ARCHIVES
+# (Keep locally on machine only — excluded from GitHub repo)
+# ============================================================
+
+*.docx
+*.doc
+*.pdf
+desktop.ini
+Docx/
+MAJOR PROJECT REPORT/
+Project Working/
+Update File/
+Baseline model of FSSAI/
+scratch/
+runtime/evidence/
+docs/
+FOODSAFE_AI_FINAL_FORENSIC_VERIFICATION_REPORT.md
+scripts/build_comprehensive_fssai_doc.py
+scripts/generate_*docx*.py
+scripts/generate_fssai_report.py
+scripts/generate_presentation_docx.py
