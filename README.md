@@ -245,9 +245,32 @@ python -m venv .venv
 
 ---
 
+## Contributors
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/dhananjayranate-25">
+        <img src="https://github.com/dhananjayranate-25.png?size=80" width="80px;" alt="Dhananjay Ranate"/><br />
+        <sub><b>Dhananjay Ranate</b></sub>
+      </a><br />
+      <sub>ML Engineering, FastAPI &amp; Architecture</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Sanket671">
+        <img src="https://github.com/Sanket671.png?size=80" width="80px;" alt="Sanket Motewar"/><br />
+        <sub><b>Sanket Motewar</b></sub>
+      </a><br />
+      <sub>Dataset, Modeling &amp; FSSAI Baseline</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 <div align="center">
 
-**Built by [Dhananjay Ranate](https://github.com/dhananjayranate-25)**  
+**Built by [Dhananjay Ranate](https://github.com/dhananjayranate-25) &amp; [Sanket Motewar](https://github.com/Sanket671)**  
 *Python · FastAPI · scikit-learn · TreeSHAP · SQLite3 · Docker · Vanilla ES6 JS*
 
 </div>
