@@ -122,6 +122,7 @@ backend/model/candidate_*.json
 # ============================================================
 
 *.docx
+!03_FSSAI_Baseline_And_Evaluation/FSSAI_vs_FoodSafeAI_Comprehensive_Report.docx
 *.doc
 *.pdf
 desktop.ini
